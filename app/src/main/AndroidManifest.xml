@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.campuslifeassistant">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:debuggable="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CampusLifeAssistant"
+        tools:targetApi="31">
+
+        <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Notice Activity -->
+        <activity
+            android:name=".NoticeActivity"
+            android:exported="false" />
+
+        <!-- Event Register Activity -->
+        <activity
+            android:name=".EventRegisterActivity"
+            android:exported="false" />
+
+        <!-- Lost Found Activity -->
+        <activity
+            android:name=".LostFoundActivity"
+            android:exported="false" />
+
+        <!-- Personal Info Activity -->
+        <activity
+            android:name=".PersonalInfoActivity"
+            android:exported="false" />
+
+        <!-- Remind Service -->
+        <service
+            android:name=".RemindService"
+            android:exported="false" />
+
+        <!-- Course Notification Receiver -->
+        <receiver
+            android:name=".CourseNotificationReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.example.campuslifeassistant.COURSE_REMINDER" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+
+</manifest>
