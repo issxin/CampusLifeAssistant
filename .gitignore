@@ -1,0 +1,17 @@
+.gradle
+.idea
+*.iml
+*.apk
+*.ap_
+*.dex
+*.class
+build/
+local.properties
+.DS_Store
+*.jks
+*.keystore
+*.log
+out/
+.classpath
+.project
+.settings/
