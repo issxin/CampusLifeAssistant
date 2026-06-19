@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f5f5"
+    tools:context=".EventRegisterActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="16dp"
+            android:background="#F44336"
+            android:layout_marginBottom="20dp">
+
+            <ImageButton
+                android:id="@+id/btn_back"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_menu_back"
+                android:scaleType="centerInside"
+                android:contentDescription="返回" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="活动报名"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#ffffff"
+                android:layout_marginLeft="16dp" />
+
+        </LinearLayout>
+
+        <!-- Register Form Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#ffffff"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="报名信息"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Name Input -->
+            <EditText
+                android:id="@+id/et_register_name"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="请输入姓名"
+                android:padding="12dp"
+                android:background="#f0f0f0"
+                android:layout_marginBottom="12dp"
+                android:textSize="14sp" />
+
+            <!-- Class Input -->
+            <EditText
+                android:id="@+id/et_register_class"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="请输入班级"
+                android:padding="12dp"
+                android:background="#f0f0f0"
+                android:layout_marginBottom="12dp"
+                android:textSize="14sp" />
+
+            <!-- Phone Input -->
+            <EditText
+                android:id="@+id/et_register_phone"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="请输入联系电话"
+                android:padding="12dp"
+                android:background="#f0f0f0"
+                android:layout_marginBottom="12dp"
+                android:inputType="phone"
+                android:textSize="14sp" />
+
+            <!-- Activity Type Spinner -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="活动类型"
+                    android:textSize="14sp"
+                    android:textColor="#666666"
+                    android:layout_marginBottom="6dp" />
+
+                <Spinner
+                    android:id="@+id/spinner_event_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="#f0f0f0"
+                    android:padding="12dp" />
+
+            </LinearLayout>
+
+            <!-- Activity Name Input -->
+            <EditText
+                android:id="@+id/et_event_name"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="请输入活动名称"
+                android:padding="12dp"
+                android:background="#f0f0f0"
+                android:layout_marginBottom="12dp"
+                android:textSize="14sp" />
+
+            <!-- Notes Input -->
+            <EditText
+                android:id="@+id/et_notes"
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:hint="请输入备注信息"
+                android:padding="12dp"
+                android:background="#f0f0f0"
+                android:layout_marginBottom="16dp"
+                android:gravity="top"
+                android:textSize="14sp" />
+
+            <!-- Submit Button -->
+            <Button
+                android:id="@+id/btn_submit_register"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="提交报名"
+                android:textColor="#ffffff"
+                android:background="#F44336"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <!-- Clear Button -->
+            <Button
+                android:id="@+id/btn_clear_register"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="清空"
+                android:textColor="#666666"
+                android:background="#e0e0e0"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Result Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#ffffff"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="报名结果"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/tv_register_result"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="暂无报名记录"
+                android:textSize="14sp"
+                android:textColor="#666666"
+                android:padding="12dp"
+                android:background="#f9f9f9"
+                android:lineSpacingExtra="8dp" />
+
+        </LinearLayout>
+
+        <!-- History Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#ffffff"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="报名历史"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#333333"
+                android:layout_marginBottom="12dp" />
+
+            <ListView
+                android:id="@+id/lv_register_history"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="#e0e0e0"
+                android:dividerHeight="1dp" />
+
+            <TextView
+                android:id="@+id/tv_empty_history"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="暂无报名历史"
+                android:textSize="14sp"
+                android:textColor="#999999"
+                android:gravity="center"
+                android:padding="16dp" />
+
+        </LinearLayout>
+
+        <!-- Bottom Spacing -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
